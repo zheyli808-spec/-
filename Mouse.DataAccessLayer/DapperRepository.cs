@@ -23,6 +23,12 @@ namespace Mouse.DataAccessLayer
             _tableName = tableName;
         }
 
+
+        /// <summary>
+        /// Добавляет новую запись в таблицу базы данных.
+        /// Автоматически формирует SQL-запрос на основе свойств объекта.
+        /// </summary>
+        /// <param name="entity">Объект, который необходимо добавить в базу данных.</param>
         public void Add(T entity)
         {
             using (var connection =
@@ -45,6 +51,11 @@ namespace Mouse.DataAccessLayer
             }
         }
 
+
+        /// <summary>
+        /// Удаляет запись из таблицы базы данных по её идентификатору.
+        /// </summary>
+        /// <param name="entity">Объект, содержащий идентификатор удаляемой записи.</param>
         public void Delete(T entity)
         {
             using (var connection =
@@ -57,6 +68,12 @@ namespace Mouse.DataAccessLayer
             }
         }
 
+
+        /// <summary>
+        /// Получает все записи из таблицы базы данных.
+        /// Дополнительно выводит количество записей в консоль.
+        /// </summary>
+        /// <returns>Список всех записей таблицы.</returns>
         public List<T> GetAll()
         {
             using (var connection = new SqlConnection(_connectionString))
@@ -73,6 +90,13 @@ namespace Mouse.DataAccessLayer
             }
         }
 
+
+        /// <summary>
+        /// Находит запись в таблице по указанному идентификатору.
+        /// Если запись не найдена, возвращает null.
+        /// </summary>
+        /// <param name="id">Идентификатор записи для поиска.</param>
+        /// <returns>Найденная запись или null, если запись отсутствует.</returns>
         public T GetById(int id)
         {
             using (var connection =
@@ -87,7 +111,12 @@ namespace Mouse.DataAccessLayer
         }
 
 
-            public void Update(T entity)
+        /// <summary>
+        /// Обновляет данные существующей записи в базе данных
+        /// по её идентификатору.
+        /// </summary>
+        /// <param name="entity">Объект с обновлёнными данными записи.</param>
+        public void Update(T entity)
         {
             using (var connection = new SqlConnection(_connectionString))
             {

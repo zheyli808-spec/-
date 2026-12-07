@@ -6,7 +6,7 @@
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
     <ProjectGuid>{400EDB2E-924E-4359-B262-C2B9AB7C06B5}</ProjectGuid>
-    <OutputType>WinExe</OutputType>
+    <OutputType>Library</OutputType>
     <RootNamespace>Doog.WinForms</RootNamespace>
     <AssemblyName>Doog.WinForms</AssemblyName>
     <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
@@ -35,12 +35,18 @@
     <ErrorReport>prompt</ErrorReport>
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject />
+  </PropertyGroup>
   <ItemGroup>
     <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
       <HintPath>..\packages\EntityFramework.6.5.2\lib\net45\EntityFramework.dll</HintPath>
     </Reference>
     <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
       <HintPath>..\packages\EntityFramework.6.5.2\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="Ninject, Version=3.3.6.0, Culture=neutral, PublicKeyToken=c7192dc5380945e7, processorArchitecture=MSIL">
+      <HintPath>..\packages\Ninject.3.3.6\lib\net45\Ninject.dll</HintPath>
     </Reference>
     <Reference Include="System" />
     <Reference Include="System.ComponentModel.DataAnnotations" />
@@ -91,17 +97,13 @@
     <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\Dooog.Core\Mouse.Core.csproj">
-      <Project>{dab644ee-0990-4b50-a40a-75164b76effe}</Project>
-      <Name>Mouse.Core</Name>
-    </ProjectReference>
-    <ProjectReference Include="..\Mouse.DataAccessLayer\Mouse.DataAccessLayer.csproj">
-      <Project>{d4a423cd-1e42-499d-aac9-0e9a3efcefb6}</Project>
-      <Name>Mouse.DataAccessLayer</Name>
-    </ProjectReference>
     <ProjectReference Include="..\Mouse.Interfaces\Mouse.Interfaces.csproj">
       <Project>{a941e2f3-ccf6-4ae1-896c-4544ed90fb76}</Project>
       <Name>Mouse.Interfaces</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Mouse.Shared\Mouse.Shared.csproj">
+      <Project>{b737a6d5-cbad-45ae-a769-4d4f435d0d11}</Project>
+      <Name>Mouse.Shared</Name>
     </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />

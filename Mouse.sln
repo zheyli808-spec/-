@@ -13,6 +13,14 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mouse.Interfaces", "Mouse.I
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mouse.DataAccessLayer", "Mouse.DataAccessLayer\Mouse.DataAccessLayer.csproj", "{D4A423CD-1E42-499D-AAC9-0E9A3EFCEFB6}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mouse.Shared", "Mouse.Shared\Mouse.Shared.csproj", "{B737A6D5-CBAD-45AE-A769-4D4F435D0D11}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mouse.Presenter", "Mouse.Presenter\Mouse.Presenter.csproj", "{2428AF47-4BE8-4257-8746-BB6AF20DDD53}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mouse.Bootstrapper", "Mouse.Bootstrapper\Mouse.Bootstrapper.csproj", "{A863590B-1B6B-45D3-B01E-8126FEC42197}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mouse.View", "Mouse.View\Mouse.View.csproj", "{E979CBED-36B8-460B-8B43-DC6D14FA5BA4}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -39,6 +47,22 @@ Global
 		{D4A423CD-1E42-499D-AAC9-0E9A3EFCEFB6}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{D4A423CD-1E42-499D-AAC9-0E9A3EFCEFB6}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{D4A423CD-1E42-499D-AAC9-0E9A3EFCEFB6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B737A6D5-CBAD-45AE-A769-4D4F435D0D11}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B737A6D5-CBAD-45AE-A769-4D4F435D0D11}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B737A6D5-CBAD-45AE-A769-4D4F435D0D11}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B737A6D5-CBAD-45AE-A769-4D4F435D0D11}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2428AF47-4BE8-4257-8746-BB6AF20DDD53}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2428AF47-4BE8-4257-8746-BB6AF20DDD53}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2428AF47-4BE8-4257-8746-BB6AF20DDD53}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2428AF47-4BE8-4257-8746-BB6AF20DDD53}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A863590B-1B6B-45D3-B01E-8126FEC42197}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A863590B-1B6B-45D3-B01E-8126FEC42197}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A863590B-1B6B-45D3-B01E-8126FEC42197}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A863590B-1B6B-45D3-B01E-8126FEC42197}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E979CBED-36B8-460B-8B43-DC6D14FA5BA4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E979CBED-36B8-460B-8B43-DC6D14FA5BA4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E979CBED-36B8-460B-8B43-DC6D14FA5BA4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E979CBED-36B8-460B-8B43-DC6D14FA5BA4}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

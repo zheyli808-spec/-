@@ -46,7 +46,7 @@ namespace Mouse.Core.Models
         public override string ToString()
         {
             return $"{Id}. {Name} | {Color} | {Age} лет | " +
-                   $"{Weight} кг | Привита: {(IsVaccinated ? "Да" : "Нет")}";
+                   $"{Weight} гр | Привита: {(IsVaccinated ? "Да" : "Нет")}";
         }
     }
 }
