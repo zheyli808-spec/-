@@ -56,6 +56,10 @@
       <SubType>Designer</SubType>
     </ApplicationDefinition>
     <Compile Include="ViewManager.cs" />
+    <Compile Include="ViewModelManager.cs" />
+    <Compile Include="ViewModels\ViewModelBase.cs" />
+    <Compile Include="ViewModels\RelayCommand.cs" />
+    <Compile Include="ViewModels\MainViewModel.cs" />
     <Compile Include="Views\View.cs" />
     <Page Include="MainWindow.xaml">
       <Generator>MSBuild:Compile</Generator>
@@ -92,6 +96,30 @@
       <Generator>SettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>
     </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Mouse.Bootstrapper\Mouse.Bootstrapper.csproj">
+      <Project>{A863590B-1B6B-45D3-B01E-8126FEC42197}</Project>
+      <Name>Mouse.Bootstrapper</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Dooog.Core\Mouse.Core.csproj">
+      <Project>{DAB644EE-0990-4B50-A40A-75164B76EFFE}</Project>
+      <Name>Mouse.Core</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Mouse.Shared\Mouse.Shared.csproj">
+      <Project>{B737A6D5-CBAD-45AE-A769-4D4F435D0D11}</Project>
+      <Name>Mouse.Shared</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="..\Mouse.DataAccessLayer\MouseDatabase.mdf">
+      <Link>MouseDatabase.mdf</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\Mouse.DataAccessLayer\MouseDatabase_log.ldf">
+      <Link>MouseDatabase_log.ldf</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />

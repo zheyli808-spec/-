@@ -1,6 +1,7 @@
-﻿using Ninject.Modules;
+using Ninject.Modules;
 using Mouse.Interfaces;
 using Mouse.Core;
+using Mouse.Core.Interfaces;
 using MouseModel = Mouse.Core.Models.Mouse;
 
 namespace Mouse.DataAccessLayer
@@ -21,6 +22,10 @@ namespace Mouse.DataAccessLayer
                 .InSingletonScope();
 
             Bind<ILogic>()
+                .To<Logic>()
+                .InSingletonScope();
+
+            Bind<IModel>()
                 .To<Logic>()
                 .InSingletonScope();
         }

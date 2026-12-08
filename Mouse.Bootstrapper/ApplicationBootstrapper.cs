@@ -1,4 +1,4 @@
-﻿using Mouse.Core;
+using Mouse.Core;
 using Mouse.Core.Interfaces;
 using Mouse.DataAccessLayer;
 using Mouse.Shared;
@@ -21,7 +21,7 @@ namespace Mouse.Bootstrapper
         /// <returns>Модель приложения, реализующую интерфейс IModel.</returns>
         public IModel CreateModel()
         {
-            return _kernel.Get<Logic>();
+            return _kernel.Get<IModel>();
         }
     }
 }

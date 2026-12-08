@@ -199,10 +199,10 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="MouseDatabase.mdf">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
     <Content Include="MouseDatabase_log.ldf">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
       <DependentUpon>MouseDatabase.mdf</DependentUpon>
     </Content>
   </ItemGroup>

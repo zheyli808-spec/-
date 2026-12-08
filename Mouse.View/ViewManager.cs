@@ -1,34 +1,49 @@
-﻿
 using System;
 using System.Collections.Generic;
 using BaseView = Mouse.View.Views.View;
 
 namespace Mouse.View
 {
-    public class ViewManager
+    /// <summary>
+    /// Регистрирует представления и управляет их отображением.
+    /// </summary>
+    public sealed class ViewManager
     {
         private readonly Dictionary<Type, BaseView> _views =
             new Dictionary<Type, BaseView>();
 
         public void Register<TViewModel>(BaseView view)
         {
+            if (view == null)
+                throw new ArgumentNullException(nameof(view));
+
             _views[typeof(TViewModel)] = view;
         }
 
-        public void Show<TViewModel>(TViewModel viewModel)
+        public BaseView Show<TViewModel>(TViewModel viewModel)
         {
-            if (_views.TryGetValue(typeof(TViewModel), out BaseView view))
+            if (viewModel == null)
+                throw new ArgumentNullException(nameof(viewModel));
+
+            BaseView view;
+            if (!_views.TryGetValue(typeof(TViewModel), out view))
             {
-                view.DataContext = viewModel;
-                view.Show();
+                throw new InvalidOperationException(
+                    "Для ViewModel " + typeof(TViewModel).Name + " не зарегистрировано представление.");
             }
+
+            view.DataContext = viewModel;
+            view.Show();
+            return view;
         }
 
         public void Close<TViewModel>()
         {
-            if (_views.TryGetValue(typeof(TViewModel), out BaseView view))
+            BaseView view;
+            if (_views.TryGetValue(typeof(TViewModel), out view))
             {
                 view.Close();
+                _views.Remove(typeof(TViewModel));
             }
         }
     }
